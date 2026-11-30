@@ -193,8 +193,8 @@ importers:
   .:
     dependencies:
       home-assistant-query-selector:
-        specifier: 7.0.0
-        version: 7.0.0(shadow-dom-selector@6.2.3(get-promisable-result@2.0.0))
+        specifier: 8.0.0
+        version: 8.0.0(shadow-dom-selector@6.2.4(get-promisable-result@2.1.1))
       home-assistant-styles-manager:
         specifier: ^4.1.2
         version: 4.1.2
@@ -1021,8 +1021,8 @@ packages:
     resolution: {integrity: sha512-pjzuKtY64GYfWizNAJ0fr9VqttZkNiK2iS430LtIHzjBEr6bX8Am2zm4sW4Ro5wjWW5cAlRL1qAMTcXbjNAO2Q==}
     engines: {node: '>=8.0.0'}
 
-  get-promisable-result@2.0.0:
-    resolution: {integrity: sha512-DdA168VtnVn9A87CUsjPR8phpfYZRbKPA1wpzxMdZek6RZXxpphCUVgn0mqD4JJlHkLKChQd4y3bkFOEOZwcIA==}
+  get-promisable-result@2.1.1:
+    resolution: {integrity: sha512-0ttkTa0pmAq5p0+/UajXVnUXp03JuU0UMLLhRdNn0nj/s/t5hEfZbalg6rv2dx8PsBuuyrkeuSpxR4RZ3JzkKQ==}
 
   glob-parent@6.0.2:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
@@ -1059,10 +1059,10 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  home-assistant-query-selector@7.0.0:
-    resolution: {integrity: sha512-YYp71/DUESDAnV1oYajxAmO5KaKRn5Ky9zLwqF9j2/B1xMJt+kO53+RDw0W69hGH+3BRnJEWTd9ZqSqurIX9QQ==}
+  home-assistant-query-selector@8.0.0:
+    resolution: {integrity: sha512-XIXz2jy4n6tBpplxu6Mjl/tWTYG6mtPe5+20zQmRoxO/QRltZnHIrOkKfzjol6cYQnzmd0TF7rxmZRVzMq3eFg==}
     peerDependencies:
-      shadow-dom-selector: ^6.2.3
+      shadow-dom-selector: ^6.2.4
 
   home-assistant-styles-manager@4.1.2:
     resolution: {integrity: sha512-bjsLznCTgU9Gl5uAs8MLnNRHiPneoODyayFPTteU+l0x8rgnMwLq2hOUhIXY2Sf2EmpaXucYGOl6UiWTqSeWdw==}
@@ -1414,10 +1414,10 @@ packages:
   set-blocking@2.0.0:
     resolution: {integrity: sha512-KiKBS8AnWGEyLzofFfmvKwpdPzqiy16LvQfK3yv/fVH7Bj13/wl3JSR1J+rfgRE9q7xUJK4qvgS8raSOeLUehw==}
 
-  shadow-dom-selector@6.2.3:
-    resolution: {integrity: sha512-9vXWJOeJB08NbP+0s0U07NQPuVoWCbirFAmCsZVU9ePyCC1z0tZASQy4nHd+02EswHoRURM9mudGspqbd0oWYg==}
+  shadow-dom-selector@6.2.4:
+    resolution: {integrity: sha512-LxOnkHPZXQ0oktjYZ9A9DCOrnDigOMmxMV9ZcntTB+11DNbLP5l/GK/7BsfLoannhKjwd/F7TXLXh4WuN/W60g==}
     peerDependencies:
-      get-promisable-result: ^2.0.0
+      get-promisable-result: ^2.1.1
 
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
@@ -2315,7 +2315,7 @@ snapshots:
 
   get-package-type@0.1.0: {}
 
-  get-promisable-result@2.0.0: {}
+  get-promisable-result@2.1.1: {}
 
   glob-parent@6.0.2:
     dependencies:
@@ -2350,9 +2350,9 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  home-assistant-query-selector@7.0.0(shadow-dom-selector@6.2.3(get-promisable-result@2.0.0)):
+  home-assistant-query-selector@8.0.0(shadow-dom-selector@6.2.4(get-promisable-result@2.1.1)):
     dependencies:
-      shadow-dom-selector: 6.2.3(get-promisable-result@2.0.0)
+      shadow-dom-selector: 6.2.4(get-promisable-result@2.1.1)
 
   home-assistant-styles-manager@4.1.2: {}
 
@@ -2707,9 +2707,9 @@ snapshots:
 
   set-blocking@2.0.0: {}
 
-  shadow-dom-selector@6.2.3(get-promisable-result@2.0.0):
+  shadow-dom-selector@6.2.4(get-promisable-result@2.1.1):
     dependencies:
-      get-promisable-result: 2.0.0
+      get-promisable-result: 2.1.1
 
   shebang-command@2.0.0:
     dependencies:
